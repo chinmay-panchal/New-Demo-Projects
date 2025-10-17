@@ -1,4 +1,4 @@
-import 'package:api_practice/Dio_test/dio_test.dart';
+import 'package:api_practice/dio_screen.dart';
 import 'package:api_practice/httpPractice/http_practice.dart';
 import 'package:flutter/material.dart';
 
@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: DioTest(),
+      home: DioScreen(),
     );
   }
 }

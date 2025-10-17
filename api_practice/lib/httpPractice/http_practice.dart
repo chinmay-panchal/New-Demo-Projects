@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
 class HttpPractice extends StatelessWidget {
-  HttpPractice({super.key});
+  const HttpPractice({super.key});
 
   @override
   Widget build(BuildContext context) {
